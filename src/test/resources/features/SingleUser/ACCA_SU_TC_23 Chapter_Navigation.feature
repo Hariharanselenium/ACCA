@@ -3,7 +3,7 @@ Feature: SU_TC23_Chapter_Navigation
 
   @SU_TC23_Chapter_Navigation
   Scenario: SU_TC23_Chapter_Navigation
-    Given User navigate to "https://staging-cprcare.gitview.net/register" for SingleUser registration 
+    Given User navigate to " for SingleUser registration 
     When User enters the following valid registration details:
       | Field            | Value                |
       | First Name       | John1                |

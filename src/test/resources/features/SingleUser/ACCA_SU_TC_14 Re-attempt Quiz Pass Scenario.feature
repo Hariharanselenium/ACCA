@@ -3,7 +3,7 @@ Feature: SU_TC_14 Re-attempt Quiz Pass Scenario
 
   @SU_TC_14_Re-attempt_Quiz_Pass_Scenario
   Scenario: TC_14 Re-attempt Quiz Pass Scenario
-  Given User navigate to "https://staging-cprcare.gitview.net/register" for SingleUser registration 
+  Given User navigate to " for SingleUser registration 
   When User enters the following valid registration details:
     | Field         | Value                |
     | First Name    | John1                |

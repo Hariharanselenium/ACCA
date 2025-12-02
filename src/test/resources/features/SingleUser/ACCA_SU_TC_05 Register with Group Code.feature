@@ -4,7 +4,7 @@ Feature: SU_TC05_Group Code
   @SU_TC05_Group_Code 
   Scenario: TC_05 Group Code 
   
-     Given The GroupUser navigate to "https://staging-cprcare.gitview.net/groupdiscount" for Group registration 
+     Given The GroupUser navigate to " for Group registration 
   When The User enters the groupadmin registration details:
     | Field        	    | Value               |
     | First Name    	  | John                |
@@ -46,7 +46,7 @@ Feature: SU_TC05_Group Code
   
   
   
-  Given User navigate to "https://staging-cprcare.gitview.net/register" for SingleUser registration 
+  Given User navigate to " for SingleUser registration 
   When User enters the following valid registration with group code details:
     | Field         | Value                |
     | First Name    | John1                |

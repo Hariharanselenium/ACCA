@@ -3,7 +3,7 @@ Feature: SU_TC13_Take_Quiz_failed_in_quiz
 
   @SU_TC13_Take_Quiz_failed_in_quiz
   Scenario: TC_13 Take Quiz (failed in quiz)
-  Given User navigate to "https://staging-cprcare.gitview.net/register" for SingleUser registration 
+  Given User navigate to " for SingleUser registration 
   When User enters the following valid registration details:
     | Field         | Value                |
     | First Name    | John1                |

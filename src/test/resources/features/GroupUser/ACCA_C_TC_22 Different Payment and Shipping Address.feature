@@ -4,7 +4,7 @@ Feature: C_TC_22 Different Payment and Shipping Address
   @C_TC_22_Different_Payment_and_Shipping_Address
   Scenario: C_TC_22 Different Payment and Shipping Address
   
-  Given The GroupUser navigate to "https://staging-cprcare.gitview.net/groupdiscount" for Group registration 
+  Given The GroupUser navigate to " for Group registration 
   When The User enters the groupadmin registration details:
     | Field        	    | Value               |
     | First Name    	  | John                |

@@ -4,7 +4,7 @@ Feature: C_TC_19 Download and check the invoice copy
   @C_TC_19_Download_and_check_the_invoice_copy
   Scenario: C_TC_19 Download and check the invoice copy
 
-  Given The GroupUser navigate to "https://staging-cprcare.gitview.net/groupdiscount" for Group registration 
+  Given The GroupUser navigate to " for Group registration 
   When The User enters the groupadmin registration details:
     | Field        	    | Value               |
     | First Name    	  | John                |

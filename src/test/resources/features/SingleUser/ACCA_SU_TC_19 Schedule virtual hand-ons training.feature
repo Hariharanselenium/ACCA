@@ -3,7 +3,7 @@ Feature: SU_TC_19_Schedule_Virtual_HandsOn_Training
 
   @SU_TC_19_Schedule_Virtual_HandsOn_Training
   Scenario: TC_19_Schedule_Virtual_HandsOn_Training
-  Given User navigate to "https://staging-cprcare.gitview.net/register" for SingleUser registration 
+  Given User navigate to " for SingleUser registration 
   When User enters the following valid registration details:
     | Field         | Value                |
     | First Name    | John1                |

@@ -3,7 +3,7 @@
   @SU_TC24_Update_Student_Profile 
   
   Scenario: TC_24 Update Student Profile  
-  Given User navigate to "https://staging-cprcare.gitview.net/register" for SingleUser registration 
+  Given User navigate to " for SingleUser registration 
   When User enters the following valid registration details:
     | Field         | Value                |
     | First Name    | John1                |

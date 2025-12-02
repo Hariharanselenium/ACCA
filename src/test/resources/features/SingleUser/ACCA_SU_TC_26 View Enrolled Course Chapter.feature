@@ -6,7 +6,7 @@ Feature: SU_TC26_View_Enrolled_Course_Chapter
 
 Scenario: TC_26 View Enrolled Course Chapter
 
-   Given The GroupUser navigate to "https://staging-cprcare.gitview.net/groupdiscount" for Group registration 
+   Given The GroupUser navigate to " for Group registration 
   When The User enters the groupadmin registration details:
     | Field        	    | Value               |
     | First Name    	  | John                |
@@ -47,7 +47,7 @@ Scenario: TC_26 View Enrolled Course Chapter
 
 
 
-  Given User navigate to "https://staging-cprcare.gitview.net/register" for SingleUser registration 
+  Given User navigate to " for SingleUser registration 
   When User enters the following valid registration details:
     | Field         | Value                |
     | First Name    | John1                |

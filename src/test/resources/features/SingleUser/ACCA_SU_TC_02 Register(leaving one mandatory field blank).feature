@@ -3,7 +3,7 @@
 
   @SU_TC02_Register_with_leaving_one_mandatory_field_blank 
   Scenario: TC_02 Register(leaving one mandatory field blank)
-  Given User navigate to "https://staging-cprcare.gitview.net/register" for SingleUser registration 
+  Given User navigate to " for SingleUser registration 
   When User enters the following valid registration details with leaving one mandatory field blank
     | Field         | Value                  |
     | First Name    | John1                  |

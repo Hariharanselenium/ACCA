@@ -3,7 +3,7 @@ Feature:SU_TC_20 Download wallet card
 
   @SU_TC_20_Download_wallet_card
   Scenario: TC_20 Download wallet card
-   Given User navigate to "https://staging-cprcare.gitview.net/register" for SingleUser registration 
+   Given User navigate to " for SingleUser registration 
    When User enters the following valid registration details:
     | Field         | Value                |
     | First Name    | John1                |

@@ -4,7 +4,7 @@ Feature: C_TC_18 Edit Group Profile after Purchasing Codes
   @C_TC_18_Edit_Group_Profile_after_Purchasing_Codes
   Scenario: C_TC_18 Edit Group Profile after Purchasing Codes
 
-  Given The GroupUser navigate to "https://staging-cprcare.gitview.net/groupdiscount" for Group registration 
+  Given The GroupUser navigate to " for Group registration 
   When The User enters the groupadmin registration details:
     | Field        	    | Value               |
     | First Name    	  | John                |

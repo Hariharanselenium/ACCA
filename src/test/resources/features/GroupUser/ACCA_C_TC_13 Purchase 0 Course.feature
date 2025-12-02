@@ -4,7 +4,7 @@ Feature: C_TC_13_Purchase_0_course
   @C_TC_13_Purchase_0_course
   Scenario: C_TC_13 Purchase 0 course
 
-  Given The GroupUser navigate to "https://staging-cprcare.gitview.net/groupdiscount" for Group registration 
+  Given The GroupUser navigate to " for Group registration 
   When The User enters the groupadmin registration details:
     | Field        	    | Value               |
     | First Name    	  | John                |

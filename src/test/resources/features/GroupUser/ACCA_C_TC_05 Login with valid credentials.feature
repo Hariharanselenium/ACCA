@@ -3,7 +3,7 @@ Feature: C_TC_05_Login_With_Valid_Credentials
 
   @C_TC_05_Login_With_Valid_Credentials
   Scenario:  C_TC_05_Login_With_Valid_Credentials
-    Given The GroupUser navigates to the login page "https://staging-cprcare.gitview.net/groupadmin/login"
+    Given The GroupUser navigates to the login page "
     When The GroupUser enters the following login credentials:
       | Field    | Value                      	  |
       | Email    | john.doe@example.com			      |

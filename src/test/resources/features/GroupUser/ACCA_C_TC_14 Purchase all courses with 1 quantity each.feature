@@ -4,7 +4,7 @@ Feature: C_TC_14 Purchase all courses with 1 quantity each
   @C_TC_14_Purchase_all_courses_with_1_quantity_each
   Scenario: C_TC_14 Purchase all courses with 1 quantity each
 
-  Given The GroupUser navigate to "https://staging-cprcare.gitview.net/groupdiscount" for Group registration 
+  Given The GroupUser navigate to " for Group registration 
   When The User enters the groupadmin registration details:
     | Field        	    | Value               |
     | First Name    	  | John                |

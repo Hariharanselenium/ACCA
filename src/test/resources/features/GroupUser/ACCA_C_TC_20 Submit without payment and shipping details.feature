@@ -4,7 +4,7 @@ Feature: C_TC_20 Submit without payment and shipping details
   @C_TC_20_Submit_without_payment_and_shipping_details
   Scenario: C_TC_20 Submit without payment and shipping details
 
-  Given The GroupUser navigate to "https://staging-cprcare.gitview.net/groupdiscount" for Group registration 
+  Given The GroupUser navigate to " for Group registration 
   When The User enters the groupadmin registration details:
     | Field        	    | Value               |
     | First Name    	  | John                |

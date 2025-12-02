@@ -4,7 +4,7 @@ Feature:SU_TC11_Forgot_Password_with_Invalid_Username_or_Email
 @SU_TC11_Forgot_Password_with_Invalid_Username_or_Email
 Scenario: TC_11 Forgot Password with Invalid Username or Email 
 
-  Given User navigates to the login page "https://staging-cprcare.gitview.net/user/login"
+  Given User navigates to the login page "
   When User clicks on Click Here to Reset
   Then User should redirected to the Reset Password page 
   When User enter the Invalid Username/Email as "Mythili100"

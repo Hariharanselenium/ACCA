@@ -3,7 +3,7 @@ Feature: SU_TC28_logout
 
 @SU_TC28_logout 
 Scenario: TC_28 Logout   
-  Given User navigates to the login page "https://staging-cprcare.gitview.net/user/login?version=v2"
+  Given User navigates to the login page "
   When User enters valid login credentials:
     | Field    | Value              |
     | Username | johndoeshankar     |

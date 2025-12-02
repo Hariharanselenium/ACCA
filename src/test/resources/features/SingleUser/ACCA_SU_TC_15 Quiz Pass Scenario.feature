@@ -3,7 +3,7 @@ Feature: SU_TC_15 Quiz Pass Scenario
 
   @SU_TC_15_Quiz_Pass_Scenario
   Scenario: TC_15 Quiz Pass Scenario
-  Given User navigate to "https://staging-cprcare.gitview.net/register" for SingleUser registration 
+  Given User navigate to " for SingleUser registration 
   When User enters the following valid registration details:
     | Field         | Value                |
     | First Name    | John1                |

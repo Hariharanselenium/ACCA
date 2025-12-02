@@ -3,7 +3,7 @@ Feature: SU_TC18_Certificate_download
 
   @SU_TC18_Certificate_download
   Scenario: SU_TC18_Certificate_download
-  Given User navigate to "https://staging-cprcare.gitview.net/register" for SingleUser registration 
+  Given User navigate to " for SingleUser registration 
   When User enters the following valid registration details:
     | Field         | Value                |
     | First Name    | John1                |

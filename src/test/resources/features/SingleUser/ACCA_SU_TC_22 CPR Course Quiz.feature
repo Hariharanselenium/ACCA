@@ -3,7 +3,7 @@ Feature: @SU_TC_22_CPR_Course_Quiz
 
 @SU_TC_22_CPR_Course_Quiz  
 Scenario: SU_TC_22 CPR Course Quiz
-  Given User navigate to "https://staging-cprcare.gitview.net/register" for SingleUser registration 
+  Given User navigate to " for SingleUser registration 
   When User enters the following valid registration details:
     | Field         | Value                |
     | First Name    | John1                |

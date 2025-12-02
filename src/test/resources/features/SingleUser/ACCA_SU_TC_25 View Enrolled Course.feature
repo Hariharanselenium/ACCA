@@ -7,7 +7,7 @@ Feature: SU_TC25_ View Enrolled Course
 Scenario: SU_TC_25 View Enrolled Course
 
 
-    Given The GroupUser navigate to "https://staging-cprcare.gitview.net/groupdiscount" for Group registration 
+    Given The GroupUser navigate to " for Group registration 
   When The User enters the groupadmin registration details:
     | Field        	    | Value               |
     | First Name    	  | John                |
@@ -51,7 +51,7 @@ Scenario: SU_TC_25 View Enrolled Course
 
 
 
-  Given User navigate to "https://staging-cprcare.gitview.net/register" for SingleUser registration 
+  Given User navigate to " for SingleUser registration 
   When User enters the following valid registration details:
     | Field         | Value                |
     | First Name    | John1                |

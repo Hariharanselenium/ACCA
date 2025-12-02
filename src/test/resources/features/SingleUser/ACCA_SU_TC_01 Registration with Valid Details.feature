@@ -3,7 +3,7 @@
 
   @SU_TC01_Register_with_valid_credentials
   Scenario: TC_01 Registration with Valid Details
-  Given User navigate to "https://staging-cprcare.gitview.net/register" for SingleUser registration 
+  Given User navigate to " for SingleUser registration 
   When User enters the following valid registration details:
     | Field         | Value                |
     | First Name    | John1                |

@@ -3,7 +3,7 @@ Feature: SU_TC_17_Purchase_add-on_course_after_attending_the_Quiz
 
   @SU_TC_17_Purchase_add-on_course_after_attending_the_Quiz
   Scenario: TC_17 Purchase add-on course after attending the Quiz
-  Given User navigate to "https://staging-cprcare.gitview.net/register" for SingleUser registration 
+  Given User navigate to " for SingleUser registration 
   When User enters the following valid registration details:
     | Field         | Value                |
     | First Name    | John1                |

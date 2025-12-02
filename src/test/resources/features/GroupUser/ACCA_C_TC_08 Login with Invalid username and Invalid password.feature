@@ -3,7 +3,7 @@ Feature: C_TC_08_Login_With_invalid_Username_And_invalid_Password
 
   @C_TC_08_Login_With_Invalid_Username_And_Invalid_Password
   Scenario: C_TC_08_Login_With_invalid_Username_And_invalid_Password
-    Given The GroupUser navigates to the login page "https://staging-cprcare.gitview.net/groupadmin/login"
+    Given The GroupUser navigates to the login page "
     When The GroupUser enters the following login credentials:
       | Field    | Value                    |
       | Email    |jdhfdofd@gmail.com	  	  |

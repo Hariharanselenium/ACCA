@@ -3,7 +3,7 @@
 
   @SU_TC_16_Take_Quiz_Register_Later
   Scenario: TC_16 Take_Quiz_Register_Later
-  Given User navigate to "https://staging-cprcare.gitview.net/express" 
+  Given User navigate to " 
   Then User is on the Are you a Healthcare Provider? Page
 
   When User select "Yes - I am a Healthcare Professional"

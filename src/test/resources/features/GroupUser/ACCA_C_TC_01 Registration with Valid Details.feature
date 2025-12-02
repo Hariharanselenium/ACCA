@@ -3,7 +3,7 @@ Feature: C_TC_01_Groupadmin_Registration_with_Valid_Details
 
   @C_TC_01_Groupadmin_Registration_with_Valid_Details 
   Scenario: C_TC_01 Groupadmin Registration with Valid Details
-  Given The GroupUser navigate to "https://staging-cprcare.gitview.net/groupdiscount" for Group registration 
+  Given The GroupUser navigate to " for Group registration 
   When The User enters the groupadmin registration details:
     | Field        	    | Value               |
     | First Name    	  | John                |

@@ -4,7 +4,7 @@ Feature: C_TC_12_Purchase_course_with_Invalid_coupon
   @C_TC_12_Purchase_course_with_Invalid_coupon
   Scenario: C_TC_12 Purchase course with Invalid coupon
 
-  Given The GroupUser navigate to "https://staging-cprcare.gitview.net/groupdiscount" for Group registration 
+  Given The GroupUser navigate to " for Group registration 
   When The User enters the groupadmin registration details:
     | Field        	    | Value               |
     | First Name    	  | John                |

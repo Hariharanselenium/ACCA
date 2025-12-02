@@ -4,7 +4,7 @@ Feature: SU_TC12_Place_Order_CPR_Store
 @SU_TC12_Place_Order_CPR_Store  
 
 Scenario: SU_TC12_Place Order - CPR Store
-  Given User navigate to "https://staging-cprcare.gitview.net/register" for SingleUser registration 
+  Given User navigate to " for SingleUser registration 
   When User enters the following valid registration details:
     | Field         | Value                |
     | First Name    | John1                |

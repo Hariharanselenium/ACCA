@@ -3,7 +3,7 @@ Feature: C_TC_07_Login_With_Valid_Username_And_Invalid_Password
 
   @C_TC_07_Login_With_Invalid_Username_And_Valid_Password
   Scenario: C_TC_07_Login_With_Valid_Username_And_Invalid_Password
-    Given The GroupUser navigates to the login page "https://staging-cprcare.gitview.net/groupadmin/login"
+    Given The GroupUser navigates to the login page "
     When The GroupUser enters the following login credentials:
       | Field    | Value                      |
       | Email    | acbzyx@gmail.com			      |

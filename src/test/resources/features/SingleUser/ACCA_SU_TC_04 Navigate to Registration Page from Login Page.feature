@@ -3,7 +3,7 @@
     
   @SU_TC04_Navigate_to_Registration_Page_from_Login_Page   
   Scenario: TC_04 Navigate to Registration Page from Login Page
-  Given User navigates to the login page "https://staging-cprcare.gitview.net/user/login" 
+  Given User navigates to the login page " 
   When User clicks on the Register Here link
   Then User should be redirected to the registration page
   When User enters the following valid registration details:

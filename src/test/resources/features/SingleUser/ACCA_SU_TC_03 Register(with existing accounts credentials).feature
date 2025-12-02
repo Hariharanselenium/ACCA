@@ -3,7 +3,7 @@
 
   @SU_TC03_Register_with_existing_accounts_credentials
   Scenario: TC_03 Register(with existing accounts credentials)
-  Given User navigate to "https://staging-cprcare.gitview.net/register" for SingleUser registration 
+  Given User navigate to " for SingleUser registration 
   When User enters the following valid existing registration details:
     | Field         | Value                 |
     | First Name    | John                  |

@@ -4,7 +4,7 @@ Feature: C_TC_15 Purchase Codes – select quantity above 5
   @C_TC_15_Purchase_Codes_select_quantity_above_5
   Scenario: C_TC_15 Purchase Codes – select quantity above 5
 
-  Given The GroupUser navigate to "https://staging-cprcare.gitview.net/groupdiscount" for Group registration 
+  Given The GroupUser navigate to " for Group registration 
   When The User enters the groupadmin registration details:
     | Field        	    | Value               |
     | First Name    	  | John                |
